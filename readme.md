@@ -48,5 +48,5 @@ hotel-booking-revenue-cancellation-analytics/
 ```
 
 ## Data Source & Limitations
-- **Source:** Public Hotel Booking Demand dataset (`hotel_bookings.csv`, 2015–2017 City & Resort hotel bookings). Raw/cleaned CSV files are excluded from the repository to keep it lightweight and can be reproduced by running `Hotel_Booking_Analytics.ipynb`.
+- **Source:** Public Hotel Booking Demand dataset (`hotel_bookings.csv`, 2015–2017 City & Resort hotel bookings). Raw files are excluded from the repository to keep it lightweight and can be reproduced by running `Hotel_Booking_Analytics.ipynb`.
 - **Limitations:** `adr` represents average daily room rate only (excluding ancillary F&B/spa spend), and `Non Refund` deposit bookings (`1,038` rows, `94.70%` recorded cancellation) reflect a known dataset anomaly where historical cancellations/no-shows were tagged as non-refundable.
